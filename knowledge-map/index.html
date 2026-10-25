@@ -1,0 +1,57 @@
+---
+layout: default
+title: Knowledge Graph
+nav: Knowledge Graph
+map: true
+---
+<div class="map-view-bar">
+  <button id="map-view-toggle" class="map-view-toggle" type="button" aria-live="polite">目录视图</button>
+</div>
+
+<section class="radial-map-shell" aria-label="方案 3 知识图谱">
+  <div class="radial-map-tools" aria-label="图谱缩放控制">
+    <div class="radial-branch-actions">
+      <button id="radial-collapse-all" type="button">全部收起</button>
+      <button id="radial-expand-all" type="button">全部展开</button>
+    </div>
+    <div class="radial-zoom-actions">
+      <button id="radial-zoom-out" type="button">缩小 −</button>
+      <button id="radial-fit" type="button">适合画布</button>
+      <button id="radial-zoom-in" type="button">放大 ＋</button>
+    </div>
+  </div>
+  <div class="radial-map-scroll" aria-label="可拖动和缩放的知识图谱画布">
+    <svg id="radial-map" class="radial-map" viewBox="0 0 1200 720" role="group" aria-label="可交互的 XMind 风格个人知识图谱" aria-describedby="radial-status">
+      <g id="radial-edges"></g>
+      <g id="radial-nodes"></g>
+    </svg>
+  </div>
+  <p id="radial-status" class="radial-status" aria-live="polite">点击主题展开或收起，拖动画布并使用滚轮缩放。</p>
+</section>
+
+<section class="knowledge-workspace" aria-label="个人知识图谱">
+  <div class="mindmap-panel">
+    <div class="mindmap-tools">
+      <div class="tree-actions"><button id="expand-all" type="button">全部展开</button><button id="collapse-all" type="button">全部收起</button></div>
+      <div class="text-actions"><span>文字：</span><button type="button" data-tree-size="13px" aria-pressed="false">小</button><button type="button" data-tree-size="15px" aria-pressed="true">中</button><button type="button" data-tree-size="17px" aria-pressed="false">大</button></div>
+    </div>
+    <div id="knowledge-tree" class="knowledge-tree" data-source="{{ '/assets/data/personal-mindmap.json' | relative_url }}" aria-label="知识主题目录">正在载入知识图谱…</div>
+  </div>
+
+  <div id="map-splitter" class="map-splitter" role="separator" aria-label="调整目录栏宽度" aria-orientation="vertical" aria-valuemin="240" aria-valuemax="480" aria-valuenow="300" tabindex="0"></div>
+
+  <article class="knowledge-detail" aria-live="polite">
+    <div class="detail-inner">
+      <p id="detail-breadcrumb" class="detail-breadcrumb">Knowledge Graph</p>
+      <h2 id="detail-title" class="detail-title">选择一个主题</h2>
+      <p id="detail-summary" class="detail-summary detail-empty">从左侧目录选择一个节点，在这里查看它所在的知识路径、子主题和相关笔记。</p>
+      <section id="detail-child-section" class="detail-section" hidden><h2>子主题</h2><ul id="detail-children" class="detail-list"></ul></section>
+      <section class="detail-section"><h2>相关笔记</h2><ul id="detail-posts" class="detail-list"></ul></section>
+    </div>
+  </article>
+</section>
+
+<script type="application/json" id="knowledge-posts">[
+{% for post in site.posts %}{"title":{{ post.title | jsonify }},"url":{{ post.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}
+]</script>
+<script src="{{ '/assets/js/personal-mindmap.js' | relative_url }}" defer></script>

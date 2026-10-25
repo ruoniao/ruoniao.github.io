@@ -1,0 +1,12 @@
+---
+layout: default
+title: Daily
+nav: Daily
+permalink: /Daily/
+---
+{% assign daily_posts = site.posts | where: 'section', 'notes' %}
+{% if daily_posts.size > 0 %}
+<ul class="archive-list archive-list-direct">
+  {% for post in daily_posts %}<li class="archive-row"><time>{{ post.date | date: '%d %b, %Y' }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% endfor %}
+</ul>
+{% else %}<p class="archive-empty">这里还没有 Daily 记录。</p>{% endif %}

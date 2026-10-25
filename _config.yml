@@ -1,42 +1,35 @@
 title: 若鸟的博客
-description: 若鸟的个人主页：系统、模型与工程实践，笔记和持续探索的知识山脉。
+description: 若鸟的个人博客：日常、文章与持续生长的知识图谱。
 
 url: https://ruoniao.github.io
-paginate_path: "blog/page:num/"
 permalink: blog/:title/
 
 markdown: kramdown
 highlighter: rouge
 plugins: []
 
-
 navigation:
- - title: Home
-   url: /
- - title: Blog
-   url: /blog/
- - title: QuantifiedSelf
-   url: /quantified-self/
- - title: About
-   url: /about/
+  - title: Daily
+    url: /Daily/
+  - title: Article
+    url: /Article/
+  - title: Knowledge Graph
+    url: /knowledge-map/
+  - title: Me
+    url: /about-me/
 
 social:
-   github: ruoniao
-   #linkedin: in/yanan-zhao-7691317b?trk=hp-identity-photo
-   #facebook: profile.php?id=100014334455077
-   email: ruoniao.zg@gmail.com
+  github: ruoniao
+  email: ruoniao.zg@gmail.com
 
 defaults:
-  -
-    scope:
+  - scope:
       path: ""
       type: "pages"
     values:
       comments: false
 
 google_analytics: "G-8T0256ERR4"
-
-# development configurations
 host: 0.0.0.0
 
 exclude: [Gemfile, Gemfile.lock, README.md, design-qa.md, docs, scripts, vendor, node_modules]

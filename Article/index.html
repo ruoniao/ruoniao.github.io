@@ -1,0 +1,9 @@
+---
+layout: default
+title: Article
+nav: Article
+permalink: /Article/
+---
+<ul class="archive-list archive-list-direct">
+  {% for post in site.posts %}{% unless post.section == 'notes' %}<li class="archive-row"><time>{{ post.date | date: '%d %b, %Y' }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% endunless %}{% endfor %}
+</ul>

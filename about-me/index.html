@@ -1,0 +1,17 @@
+---
+layout: default
+title: Me
+nav: Me
+permalink: /about-me/
+---
+{% assign profile = site.data.profile %}
+<article class="me-page">
+  <header class="page-intro"><h1>Me</h1></header>
+  <div class="me-intro">{% for paragraph in profile.intro %}<p>{{ paragraph }}</p>{% endfor %}</div>
+
+  <section class="me-section"><h2>正在关注</h2><dl class="plain-list">{% for item in profile.focus %}<div class="plain-row"><dt>{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</dt><dd>{{ item }}</dd></div>{% endfor %}</dl></section>
+
+  <section class="me-section"><h2>项目与实践</h2><ul class="project-list">{% for project in profile.projects %}{% unless project.url contains 'quantified-self' %}<li><h3><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3><p>{{ project.description }}</p></li>{% endunless %}{% endfor %}</ul></section>
+
+  <section class="me-section"><h2>找到我</h2><p class="contact-line"><a href="{{ profile.github }}">GitHub</a> / <a href="mailto:{{ profile.email }}">Email</a></p></section>
+</article>

@@ -1,0 +1,1171 @@
+{
+    "id":  "a81aaf27-912e-45dd-ae58-e1afe91a4a62",
+    "title":  "个人知识图谱",
+    "children":  [
+                     {
+                         "id":  "4061b130-547e-416f-9a23-5871ed1c5fe8",
+                         "title":  "计算机原理与软件工程",
+                         "children":  [
+                                          {
+                                              "id":  "4b645861-be64-472d-8731-0f16695ed994",
+                                              "title":  "计算机原理",
+                                              "children":  [
+                                                               {
+                                                                   "id":  "eaa20645-b331-4e01-b9a5-6eee8377be52",
+                                                                   "title":  "软件执行原理",
+                                                                   "children":  [
+                                                                                    {
+                                                                                        "id":  "16df2c41-5290-4610-a7d9-9ec9a6192ef5",
+                                                                                        "title":  "数据的表示",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "9765c33d-cb20-49e4-bcb0-1595e51074ab",
+                                                                                        "title":  "程序的执行原理",
+                                                                                        "children":  [
+                                                                                                         {
+                                                                                                             "id":  "2f8a4f50-40f0-4e30-b9ff-98197799cb7b",
+                                                                                                             "title":  "汇编语言",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "02f6ae0f-f565-42eb-8c6a-c667e41148d0",
+                                                                                                             "title":  "编译链接装载与库",
+                                                                                                             "children":  [
+                                                                                                                              {
+                                                                                                                                  "id":  "25ff76dd-99cd-4299-bd01-4cbd968fa84b",
+                                                                                                                                  "title":  "编译器",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              }
+                                                                                                                          ]
+                                                                                                         }
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "df7bb02b-4345-436b-9da7-497ae7195692",
+                                                                                        "title":  "数据结构与算法",
+                                                                                        "children":  [
+                                                                                                         {
+                                                                                                             "id":  "6cd3a040-7207-4766-ad02-2baa4e929858",
+                                                                                                             "title":  "数据机构",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "aa1aa5e3-e86e-4a68-98e3-6dd0adf2ce7f",
+                                                                                                             "title":  "算法",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         }
+                                                                                                     ]
+                                                                                    }
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "id":  "1072ec27-e368-4d84-8c2e-ea8dbda82353",
+                                                                   "title":  "硬件体系结构",
+                                                                   "children":  [
+                                                                                    {
+                                                                                        "id":  "06e2551f-2e83-487f-91e4-dba28b2e6bf1",
+                                                                                        "title":  "CPU原理",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "60bb65a5-328c-4e6b-89de-ffb58d81c97f",
+                                                                                        "title":  "内存",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "6b2bcad9-0416-472c-9f84-406ec7b4dbd5",
+                                                                                        "title":  "总线",
+                                                                                        "children":  [
+                                                                                                         {
+                                                                                                             "id":  "7aa05ea2-2a88-442c-ad0d-d5dc855d2d8f",
+                                                                                                             "title":  "PCIE体系",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         }
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "df8d6693-b851-4617-bcaf-321e3a29b6cf",
+                                                                                        "title":  "硬盘",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "95db85c1-a599-490f-9b5a-7e3625e946d6",
+                                                                                        "title":  "GPU",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    }
+                                                                                ]
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "id":  "59aba10d-0b18-4f00-a99a-b7d65ebe838a",
+                                              "title":  "操作系统",
+                                              "children":  [
+                                                               {
+                                                                   "id":  "fc0cc258-8b00-4e2d-9f99-e66e1cf3fc7b",
+                                                                   "title":  "Linux内核",
+                                                                   "children":  [
+                                                                                    {
+                                                                                        "id":  "d922ce07-3cd0-4e0f-a67a-c5aac7bf28a0",
+                                                                                        "title":  "系统的构建与启动过程",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "75156a4d-c323-493f-9892-d42c117bd60e",
+                                                                                        "title":  "进程",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "d629de1e-4c2f-4f57-8e6c-42800bc2331f",
+                                                                                        "title":  "内存管理",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    }
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "id":  "663a2794-5f5a-4acb-bd17-3c9818b3a66a",
+                                                                   "title":  "虚拟化",
+                                                                   "children":  [
+
+                                                                                ]
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "id":  "22c6c570-41fb-47cb-ba38-f6603dc29451",
+                                              "title":  "网络技术",
+                                              "children":  [
+                                                               {
+                                                                   "id":  "436833e8-a7f4-4874-b2ce-359bd527f04a",
+                                                                   "title":  "TCP/IP",
+                                                                   "children":  [
+
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "id":  "4ca85f66-2c77-47b9-b290-c3b5390b0a6c",
+                                                                   "title":  "虚拟网络",
+                                                                   "children":  [
+
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "id":  "d8fb7ed3-0fd8-423f-99b6-413806c0f162",
+                                                                   "title":  "DPDK高性能网络",
+                                                                   "children":  [
+
+                                                                                ]
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "id":  "88a801cb-ef1e-40d4-a12b-3d30abfc6e7e",
+                                              "title":  "存储技术",
+                                              "children":  [
+
+                                                           ]
+                                          },
+                                          {
+                                              "id":  "d0a6e84f-71e8-4854-975b-e52d5b2ab5b7",
+                                              "title":  "软件工程",
+                                              "children":  [
+                                                               {
+                                                                   "id":  "e5ca6213-404b-4182-92bf-ff6d8c6e5aa1",
+                                                                   "title":  "架构最佳实践",
+                                                                   "children":  [
+
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "id":  "5d2cf4c7-5810-4ff2-ab5f-55770cb977cb",
+                                                                   "title":  "编程语言",
+                                                                   "children":  [
+
+                                                                                ]
+                                                               }
+                                                           ]
+                                          }
+                                      ]
+                     },
+                     {
+                         "id":  "45a1a912-fefd-4351-beb8-05a4ce646171",
+                         "title":  "AI知识技能栈",
+                         "children":  [
+                                          {
+                                              "id":  "83b17054-d076-4471-987e-6b6fa1a5c6f8",
+                                              "title":  "理论知识",
+                                              "children":  [
+                                                               {
+                                                                   "id":  "b3193dc9-cdde-43b3-a29c-55dd4f8723bc",
+                                                                   "title":  "基础数学理论",
+                                                                   "children":  [
+                                                                                    {
+                                                                                        "id":  "49c3f395-880d-4db7-b05f-520d5e69c552",
+                                                                                        "title":  "1.线性代数",
+                                                                                        "children":  [
+                                                                                                         {
+                                                                                                             "id":  "d7fbee63-01a6-4c0f-8304-fc49f74a61fd",
+                                                                                                             "title":  "1.向量空间及性质",
+                                                                                                             "children":  [
+                                                                                                                              {
+                                                                                                                                  "id":  "a635f295-ca54-485b-98d9-fc645dbe360e",
+                                                                                                                                  "title":  "数量积(点积)",
+                                                                                                                                  "children":  [
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "fe922d96-8840-48c7-b3e9-5038b850bfa4",
+                                                                                                                                                       "title":  "1.欧式几何",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "521b0759-d7d5-46a1-9ab8-85ec6221221f",
+                                                                                                                                                       "title":  "2.长度和角度",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "ad8e697f-ab30-4fb2-841d-75a2e8c7c845",
+                                                                                                                                                       "title":  "3.点积运算",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "cf202041-48a9-42b5-aca6-c6cd5874669a",
+                                                                                                                                                       "title":  "4.点积的性质",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "1130b697-5f43-40e6-bdd6-4cb3772f1039",
+                                                                                                                                                       "title":  "5.余弦相似性",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                              }
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "1747661c-dbd6-49c9-bb50-3ffebac81ff0",
+                                                                                                             "title":  "2.矩阵",
+                                                                                                             "children":  [
+                                                                                                                              {
+                                                                                                                                  "id":  "8e78c13c-8ff9-458e-8664-e35673f3a3de",
+                                                                                                                                  "title":  "矩阵的运算",
+                                                                                                                                  "children":  [
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "599d16e0-d7c7-443e-950c-06e99e931cff",
+                                                                                                                                                       "title":  "加法",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "31a95f4a-8f41-40a3-b395-1dd1f8100e03",
+                                                                                                                                                       "title":  "数乘",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "802eb109-52e6-47ab-8f8b-87e77b764ae9",
+                                                                                                                                                       "title":  "乘法",
+                                                                                                                                                       "children":  [
+                                                                                                                                                                        {
+                                                                                                                                                                            "id":  "1c3f46cd-2338-4705-8770-ad98e1428558",
+                                                                                                                                                                            "title":  "行观点",
+                                                                                                                                                                            "children":  [
+
+                                                                                                                                                                                         ]
+                                                                                                                                                                        },
+                                                                                                                                                                        {
+                                                                                                                                                                            "id":  "474513f2-28ab-487e-a540-a40831444ae6",
+                                                                                                                                                                            "title":  "列观点",
+                                                                                                                                                                            "children":  [
+
+                                                                                                                                                                                         ]
+                                                                                                                                                                        },
+                                                                                                                                                                        {
+                                                                                                                                                                            "id":  "6e44a2c3-0ec2-45b1-a576-5e8d4f4eb2bf",
+                                                                                                                                                                            "title":  "点积观点",
+                                                                                                                                                                            "children":  [
+
+                                                                                                                                                                                         ]
+                                                                                                                                                                        },
+                                                                                                                                                                        {
+                                                                                                                                                                            "id":  "fb52ed59-98b0-49f4-b0bb-31885c65fdb8",
+                                                                                                                                                                            "title":  "乘法的几何意义",
+                                                                                                                                                                            "children":  [
+
+                                                                                                                                                                                         ]
+                                                                                                                                                                        }
+                                                                                                                                                                    ]
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "204ff94e-ad0f-4c97-93d5-2fe75d006b1e",
+                                                                                                                                                       "title":  "幂运算",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "bae488e3-69c0-43ae-bd57-f5124547afdb",
+                                                                                                                                                       "title":  "矩阵的转置",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "aa87ab65-bf1b-432b-81de-d2f841631a58",
+                                                                                                                                  "title":  "矩阵的函数及几何意义",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              }
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "93df9678-8a74-4ed1-892a-75108c65c506",
+                                                                                                             "title":  "3.行列式",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "215636ec-9607-4c19-af7c-cece75e45f81",
+                                                                                                             "title":  "4.线性方程组",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "1319dfb3-b73d-48e4-acc1-f56fef8cfb2c",
+                                                                                                             "title":  "5.特征值和特征向量",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "f3f214ad-ae36-4103-af56-622e9bddd7e2",
+                                                                                                             "title":  "6.二次型",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         }
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "91e26f90-a22a-4b2a-a6b7-d678248150b2",
+                                                                                        "title":  "2.微(积)分",
+                                                                                        "children":  [
+                                                                                                         {
+                                                                                                             "id":  "1342484b-fdcc-4e9c-879b-5a411f7759a4",
+                                                                                                             "title":  "数值微分",
+                                                                                                             "children":  [
+                                                                                                                              {
+                                                                                                                                  "id":  "175c82ec-1f82-4cb4-89fc-d60431156d63",
+                                                                                                                                  "title":  "导数",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "1c7783f3-5609-41cc-a2f7-8139f4108889",
+                                                                                                                                  "title":  "偏导数",
+                                                                                                                                  "children":  [
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "5ce060d0-1a59-4b50-8226-cb2c25582295",
+                                                                                                                                                       "title":  "链式法则",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                              }
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "18eef584-19f2-430a-9673-14ce28afdac9",
+                                                                                                             "title":  "梯度",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         }
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "79b1b012-2d9c-4da5-a0eb-6f5ccbe20b37",
+                                                                                        "title":  "3.概率论与数理统计",
+                                                                                        "children":  [
+                                                                                                         {
+                                                                                                             "id":  "642f6891-1822-40ac-942d-350366bac3bb",
+                                                                                                             "title":  "Subtopic 1",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         }
+                                                                                                     ]
+                                                                                    }
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "id":  "021e8f10-25c6-475e-aee8-b1f78a40d5a9",
+                                                                   "title":  "数学思维重要概念和直觉",
+                                                                   "children":  [
+                                                                                    {
+                                                                                        "id":  "9cbbd639-ca57-4828-8324-b01820c83303",
+                                                                                        "title":  "1. 三角函数",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "2903d643-8777-4afe-8389-353e87aecadc",
+                                                                                        "title":  "2.  对数",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "fc4bb68b-7bff-4cd1-91a7-784477610507",
+                                                                                        "title":  "3.   e",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "82cd0cd6-c79f-41f0-9275-c2d066431ecf",
+                                                                                        "title":  "4. 期望",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "5e14d9ca-15a2-46d9-a5b3-a75e03c1abda",
+                                                                                        "title":  "5. 极限的思想/逼近的思想",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    }
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "id":  "1aabb3b1-0217-4b6c-b082-1916b6024e58",
+                                                                   "title":  "经典机器学习",
+                                                                   "children":  [
+
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "id":  "7fc5b926-18ab-4afd-8b45-6fe4156556d4",
+                                                                   "title":  "深度神经网络",
+                                                                   "children":  [
+                                                                                    {
+                                                                                        "id":  "3cb73d66-cdb1-4bbd-8598-597da25fa1c8",
+                                                                                        "title":  "1.感知机",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "29038867-a713-4506-a732-dae44c1b2a75",
+                                                                                        "title":  "2.神经网络",
+                                                                                        "children":  [
+                                                                                                         {
+                                                                                                             "id":  "0027a702-f77a-408f-980a-ea238ab31941",
+                                                                                                             "title":  "1.激活函数（按时间演进）",
+                                                                                                             "children":  [
+                                                                                                                              {
+                                                                                                                                  "id":  "5f3ced64-a5c6-46a0-9882-0be350ac3973",
+                                                                                                                                  "title":  "1.阶跃函数",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "bdd046b3-8c4f-4e55-b103-76a00dfbb2e9",
+                                                                                                                                  "title":  "Sigmoid / Tanh",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "6c62d4a3-6697-4bd3-947f-1367960e3534",
+                                                                                                                                  "title":  "ReLU",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "4666835d-04a5-4209-b961-724b79b9d106",
+                                                                                                                                  "title":  "ReLU 演进",
+                                                                                                                                  "children":  [
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "b94c4e44-80cd-4fff-8a82-eff4077b5391",
+                                                                                                                                                       "title":  "Leaky ReLU",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "b6a353aa-3e6e-4def-902a-cc43b728bcb9",
+                                                                                                                                                       "title":  "PReLU（参数化）",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "3195688e-ab35-4744-8d29-c7daa2e662c6",
+                                                                                                                                                       "title":  "ELU",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "bee37653-86ca-46d4-938e-288bb4e511ee",
+                                                                                                                                  "title":  "Swish",
+                                                                                                                                  "children":  [
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "ffdbab46-a3ef-42c2-8ca5-877cdde44b78",
+                                                                                                                                                       "title":  "SiLU 通常就是 Swish 的 β=1 特例",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "98ec08f0-270f-4294-896b-cae96c3b8a56",
+                                                                                                                                  "title":  "BatchNorm + ReLU 不仅算法优化，使用结构优化",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "93530bda-bfb4-487c-ab60-f37264dafc4d",
+                                                                                                                                  "title":  "GeLU",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              }
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "a2d4f646-c475-4c39-b610-18bdd8797b68",
+                                                                                                             "title":  "2.卷积神经网络",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "2e490b0a-7885-4954-8f90-132c4de5d844",
+                                                                                                             "title":  "3.原生Transformer",
+                                                                                                             "children":  [
+                                                                                                                              {
+                                                                                                                                  "id":  "6a1edf01-5ee7-4576-96fa-85e99d67a5ae",
+                                                                                                                                  "title":  "位置编码",
+                                                                                                                                  "children":  [
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "360e0acd-e139-4a56-9dc8-f8de26b2d36f",
+                                                                                                                                                       "title":  "绝对位置编码",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "b6766022-03bd-44b2-98c1-7a281da94feb",
+                                                                                                                                                       "title":  "相对位置编码",
+                                                                                                                                                       "children":  [
+                                                                                                                                                                        {
+                                                                                                                                                                            "id":  "58c7e1fa-bd09-4049-9dc4-dfe507a69219",
+                                                                                                                                                                            "title":  "1.正余弦位置编码",
+                                                                                                                                                                            "children":  [
+
+                                                                                                                                                                                         ]
+                                                                                                                                                                        },
+                                                                                                                                                                        {
+                                                                                                                                                                            "id":  "fe83c6db-0545-4b00-873a-994cc48fb6e9",
+                                                                                                                                                                            "title":  "2.旋转位置编码",
+                                                                                                                                                                            "children":  [
+
+                                                                                                                                                                                         ]
+                                                                                                                                                                        }
+                                                                                                                                                                    ]
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "19027d25-7e4f-4b4a-b583-1a07e63aabeb",
+                                                                                                                                  "title":  "FFN前馈神经网络",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              }
+                                                                                                                          ]
+                                                                                                         }
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "ee7f0fa8-8260-43f3-a73d-3e6f003e5d37",
+                                                                                        "title":  "3.深度网络",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "a71149b5-4b15-4dc0-baf8-7674e932cf54",
+                                                                                        "title":  "4.梯度下降",
+                                                                                        "children":  [
+                                                                                                         {
+                                                                                                             "id":  "717d3fb1-f705-4bc9-876f-4b665b9b1af4",
+                                                                                                             "title":  "归一化",
+                                                                                                             "children":  [
+                                                                                                                              {
+                                                                                                                                  "id":  "525ce77c-f363-4a6f-9a5d-5e62dadc60ef",
+                                                                                                                                  "title":  "BN批归一化",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "059ceed9-075f-4ba5-bd05-4ab342e4f6be",
+                                                                                                                                  "title":  "LN层归一化",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              }
+                                                                                                                          ]
+                                                                                                         }
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "d1f9777c-3220-4f6e-80f0-6f6b34b9337d",
+                                                                                        "title":  "5.反向传播",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "2dafd1b3-4c30-457e-ad05-48780f7fc104",
+                                                                                        "title":  "4.优化算法",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    }
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "id":  "b072d723-21c1-4f83-84cc-8f6c87ba8411",
+                                                                   "title":  "强化学习（本质：在马尔可夫决策过程中利用贝尔曼最优方程求解/逼近最优策略，而评价最佳策略的方式是找到最优价值）",
+                                                                   "children":  [
+                                                                                    {
+                                                                                        "id":  "f029b02d-87dd-42d3-9087-75bee202e950",
+                                                                                        "title":  "1. 马尔可夫概念",
+                                                                                        "children":  [
+                                                                                                         {
+                                                                                                             "id":  "a68e0438-f8c0-46ca-bf1a-6493b43d243c",
+                                                                                                             "title":  "马尔可夫决策过程",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         }
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "1b94f765-f8e8-42d1-b318-ae9bae8c888f",
+                                                                                        "title":  "2.贝尔曼方程",
+                                                                                        "children":  [
+                                                                                                         {
+                                                                                                             "id":  "aac544da-0ec6-494a-92a3-2319a8899759",
+                                                                                                             "title":  "1. 贝尔曼方程",
+                                                                                                             "children":  [
+                                                                                                                              {
+                                                                                                                                  "id":  "92deec7f-2ece-4d3e-b0c1-dee3e07fa37c",
+                                                                                                                                  "title":  "1.概念",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "9a2f19f4-c597-4084-9c98-8623777883fa",
+                                                                                                                                  "title":  "2.性质",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "f8086b0a-1938-4b87-894f-e36d7dec4249",
+                                                                                                                                  "title":  "3.用途",
+                                                                                                                                  "children":  [
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "2033b133-919c-46cf-bc36-71f22c724891",
+                                                                                                                                                       "title":  "贝尔曼期望方程",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "eac661b2-9412-4c13-b167-6ca7a59dc1d8",
+                                                                                                                                                       "title":  "贝尔曼最优方程",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                              }
+                                                                                                                          ]
+                                                                                                         }
+                                                                                                     ]
+                                                                                    }
+                                                                                ]
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "id":  "be89b5eb-299c-4713-ae3d-ae1e1fc04f3f",
+                                              "title":  "数据集工程",
+                                              "children":  [
+                                                               {
+                                                                   "id":  "0d839401-a78a-4dcb-ab8d-f2441f062533",
+                                                                   "title":  "数据格式",
+                                                                   "children":  [
+                                                                                    {
+                                                                                        "id":  "c8697c5f-7bf1-495f-8891-5318c5fcd72e",
+                                                                                        "title":  "预训练数据格式",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    }
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "id":  "c9d814b1-52ee-45f9-8ec0-209ebc09a31e",
+                                                                   "title":  "数据的模态",
+                                                                   "children":  [
+
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "id":  "a3d34b4c-d91e-487c-9038-5710482eac52",
+                                                                   "title":  "数据的直觉",
+                                                                   "children":  [
+
+                                                                                ]
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "id":  "04521de8-e665-4f09-b1e4-09f7078cc304",
+                                              "title":  "模型工程",
+                                              "children":  [
+                                                               {
+                                                                   "id":  "35c76728-d6cd-4fed-a96e-9be22e98dc5d",
+                                                                   "title":  "1.预训练",
+                                                                   "children":  [
+                                                                                    {
+                                                                                        "id":  "580d8d4b-6cf6-496f-a2dc-444e65024e82",
+                                                                                        "title":  "1.收集训练数据",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "07f8f6c8-2427-45ea-9c0f-a5dbeef68b4b",
+                                                                                        "title":  "2.数据清洗",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "97a08fca-34e0-4149-a300-878ecf3dfffb",
+                                                                                        "title":  "3.自监督训练",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "800a383c-35cb-4f35-b67f-030d0c7c3e99",
+                                                                                        "title":  "4.中期训练和退火训练",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    }
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "id":  "f53819b8-e447-414d-a85b-e90aa67375b0",
+                                                                   "title":  "2.后训练",
+                                                                   "children":  [
+                                                                                    {
+                                                                                        "id":  "06efe2ef-b2ec-4507-8f85-721cfe1e69ff",
+                                                                                        "title":  "1.收集指令数据",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "5a058c03-f79c-42f2-8ae0-a3bf314bc49d",
+                                                                                        "title":  "2.SFT监督微调",
+                                                                                        "children":  [
+                                                                                                         {
+                                                                                                             "id":  "cb9986c0-3fa5-42e3-880c-5c53a23ae5a6",
+                                                                                                             "title":  "1.全参数",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "c7bcac7a-2920-47a9-9512-cd6b604351b7",
+                                                                                                             "title":  "2.部分参数",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "ab6a31f9-413b-442a-9c29-708e9ec3009a",
+                                                                                                             "title":  "3.并联低秩-Lora",
+                                                                                                             "children":  [
+                                                                                                                              {
+                                                                                                                                  "id":  "518aea9f-08fa-4ed8-8911-bc686b74113f",
+                                                                                                                                  "title":  "Lora",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "9e3cb901-60fc-4418-b9ac-94e2ab27eb04",
+                                                                                                                                  "title":  "Lora的变体",
+                                                                                                                                  "children":  [
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "0545b5fa-76ad-4681-83f2-ed09e47a2217",
+                                                                                                                                                       "title":  "AdaLoRA",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "id":  "012cbe64-0d6a-479c-ad2a-6af5ef08f168",
+                                                                                                                                                       "title":  "QLoRA",
+                                                                                                                                                       "children":  [
+
+                                                                                                                                                                    ]
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                              }
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "33e654a0-a040-48a6-9ab9-370dc6146dd3",
+                                                                                                             "title":  "3.无参数微调",
+                                                                                                             "children":  [
+                                                                                                                              {
+                                                                                                                                  "id":  "9873bc47-1edf-4dfb-8289-6ce5ba99b86b",
+                                                                                                                                  "title":  "1.基于Prompt",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "ffe5983c-3b8f-402f-9edb-3475a0c72bca",
+                                                                                                                                  "title":  "2.RAG检索增强",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              }
+                                                                                                                          ]
+                                                                                                         }
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "c88ee731-de0a-4b62-a960-5cf6f74200f0",
+                                                                                        "title":  "3.RSFT 拒绝采样监督微调",
+                                                                                        "children":  [
+                                                                                                         {
+                                                                                                             "id":  "0f271b0c-7848-482e-bfb0-042ad89cc700",
+                                                                                                             "title":  "对模型生成的样本，剔除低质量，用高质量的样本多次迭代微调",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         }
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "17863394-e201-4f11-bd25-1e66d12eeba6",
+                                                                                        "title":  "4.对齐训练",
+                                                                                        "children":  [
+                                                                                                         {
+                                                                                                             "id":  "95fe6b39-4e3e-4fe0-bdfb-fcde36640452",
+                                                                                                             "title":  "1.DPO直接偏好训练",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "f3355cfa-0819-473c-96d1-c9da514c0f40",
+                                                                                                             "title":  "2.RLHF 基于人类反馈的强化学习",
+                                                                                                             "children":  [
+                                                                                                                              {
+                                                                                                                                  "id":  "e9d99488-63e1-4a69-ac85-cfa1e3dc9c95",
+                                                                                                                                  "title":  "PPO 近端策略优化(不稳定)",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "6ab05d0f-59dd-47ca-87ce-05e00ef07658",
+                                                                                                                                  "title":  "GRPO (Group Relative Policy Optimization) 组相对策略优化",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "744b91b3-0e74-468e-b3b0-4189567f2896",
+                                                                                                                                  "title":  "SPO-段级策略优化",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ],
+                                                                                                                                  "href":  "https://arxiv.org/abs/2505.23564"
+                                                                                                                              }
+                                                                                                                          ]
+                                                                                                         }
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "f3ae37e0-de2d-45da-bc94-076d86662b09",
+                                                                                        "title":  "5.特定能力增强",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "3099e008-bebd-4459-b419-d9115cb5f672",
+                                                                                        "title":  "6.深度思考能力训练",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "26b0ddbc-41bc-4af3-869d-cdd0ed04abde",
+                                                                                        "title":  "7. 蒸馏技术",
+                                                                                        "children":  [
+                                                                                                         {
+                                                                                                             "id":  "59352368-a820-414e-a423-6c35d531bf39",
+                                                                                                             "title":  "1.黑盒蒸馏",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "8f948bfd-b5bf-4e83-9bd7-d6d8cd52dbc3",
+                                                                                                             "title":  "2.白盒蒸馏",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         }
+                                                                                                     ]
+                                                                                    }
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "id":  "8d01f638-0b62-4d96-9124-5a23cad2ba70",
+                                                                   "title":  "3.优化技术",
+                                                                   "children":  [
+                                                                                    {
+                                                                                        "id":  "db2e623d-fdba-4f3f-be04-43f672137192",
+                                                                                        "title":  "位置编码",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "d227ac40-d2b7-4d3f-837c-66185e22709c",
+                                                                                        "title":  "深度 ",
+                                                                                        "children":  [
+                                                                                                         {
+                                                                                                             "id":  "546082bf-84dd-46d7-8eaf-f0d5fe97c622",
+                                                                                                             "title":  "自注意力",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "f8f7a1b0-1bcf-46e1-826c-966064c71b34",
+                                                                                                             "title":  "多头自注意力",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "f30110a7-7572-4c95-bd92-c02854caaecc",
+                                                                                                             "title":  "稀疏注意力机制",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "598176c6-d45e-4abf-8382-773d2f8319bb",
+                                                                                                             "title":  "分组查询注意力GQA",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "fb3d2d18-3dac-4729-bd86-f6707203ff9e",
+                                                                                                             "title":  "FlashAttention 将计算“移入”片上 SRAM",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         }
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "a3f4ca00-6857-4a5c-9dc0-bd2aceaa4d2d",
+                                                                                        "title":  "对于FFN前馈神经网络优化",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    }
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "id":  "43879dbd-2084-4b6d-95bd-7272f41f6088",
+                                                                   "title":  "4.开源实现",
+                                                                   "children":  [
+                                                                                    {
+                                                                                        "id":  "308b8d94-f078-4b45-8ea8-5489f401b37a",
+                                                                                        "title":  "miniMind",
+                                                                                        "children":  [
+                                                                                                         {
+                                                                                                             "id":  "c6a6ec9d-690c-4626-a8d2-bc8166d8000b",
+                                                                                                             "title":  "混合模型 MoE",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "833b0f82-9861-4763-bca9-ecfbe0eaa853",
+                                                                                                             "title":  "1.模型实现",
+                                                                                                             "children":  [
+                                                                                                                              {
+                                                                                                                                  "id":  "fc875c3c-6d12-4f98-a8e1-ac8f44174d72",
+                                                                                                                                  "title":  "1.GQA注意力机制",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "3dcdb7a6-2082-4ff3-8e77-acdf665a35ed",
+                                                                                                                                  "title":  "2.Moe混合专家模型",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "d007b84e-9273-4744-bf92-03aeef3e4553",
+                                                                                                                                  "title":  "3.变体的旋转位置编码",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              },
+                                                                                                                              {
+                                                                                                                                  "id":  "3bffc1d1-ca3b-4c6d-870a-9742ff8efae3",
+                                                                                                                                  "title":  "4.FFN-SiLU激活函数实现",
+                                                                                                                                  "children":  [
+
+                                                                                                                                               ]
+                                                                                                                              }
+                                                                                                                          ]
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "id":  "d5cd15d7-835b-4fe9-8e06-4f1a7116a20f",
+                                                                                                             "title":  "4.验证eval",
+                                                                                                             "children":  [
+
+                                                                                                                          ]
+                                                                                                         }
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "6782e87c-8c7e-4250-a685-227f3fa951cf",
+                                                                                        "title":  "deepseek-R1",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    },
+                                                                                    {
+                                                                                        "id":  "479ff55d-ace7-4f3e-9de2-0a95f310070b",
+                                                                                        "title":  "Qwen",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    }
+                                                                                ]
+                                                               }
+                                                           ]
+                                          },
+                                          {
+                                              "id":  "185c50f6-5c59-4fbd-a59f-33a6a543c9b7",
+                                              "title":  "算力工程",
+                                              "children":  [
+                                                               {
+                                                                   "id":  "fe79196c-9f54-45a0-bef2-dd3f23dcc1bc",
+                                                                   "title":  "算子开发优化",
+                                                                   "children":  [
+
+                                                                                ]
+                                                               },
+                                                               {
+                                                                   "id":  "384eb3e0-65dc-4527-b0b7-119b94ada113",
+                                                                   "title":  "推理框架",
+                                                                   "children":  [
+                                                                                    {
+                                                                                        "id":  "01fe5fc4-65f0-4a2e-98bd-8167a614bd00",
+                                                                                        "title":  "vllm",
+                                                                                        "children":  [
+
+                                                                                                     ]
+                                                                                    }
+                                                                                ]
+                                                               }
+                                                           ]
+                                          }
+                                      ]
+                     }
+                 ]
+}
