@@ -5,5 +5,5 @@ nav: Article
 permalink: /Article/
 ---
 <ul class="archive-list archive-list-direct">
-  {% for post in site.posts %}{% unless post.section == 'notes' %}<li class="archive-row"><time>{{ post.date | date: '%d %b, %Y' }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% endunless %}{% endfor %}
+  {% for post in site.posts %}<li class="archive-row"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%Y-%m-%d' }}</time><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>{% endfor %}
 </ul>

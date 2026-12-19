@@ -166,12 +166,12 @@
 
     const svgNS = 'http://www.w3.org/2000/svg';
     const palette = [
-      { strong: '#F9423A', soft: '#FDE1DF', line: '#F58C86' },
-      { strong: '#F6A04D', soft: '#FDEBD9', line: '#F3B26F' },
-      { strong: '#D7AC00', soft: '#FFF5BF', line: '#E5C547' },
-      { strong: '#00A86B', soft: '#DDF5EA', line: '#69C7A0' },
-      { strong: '#486AFF', soft: '#E2E8FF', line: '#8298F5' },
-      { strong: '#4D49BE', soft: '#E7E5FA', line: '#8A87D5' }
+      { strong: '#2563eb', soft: '#eff6ff', line: '#a9c4fb' },
+      { strong: '#0f766e', soft: '#f0fdfa', line: '#8ed5ca' },
+      { strong: '#b45309', soft: '#fffbeb', line: '#ecc97d' },
+      { strong: '#be185d', soft: '#fdf2f8', line: '#f0a9c8' },
+      { strong: '#6d28d9', soft: '#f5f3ff', line: '#c2b1f4' },
+      { strong: '#15803d', soft: '#f0fdf4', line: '#9dd3a7' }
     ];
     const itemById = new Map();
     const expanded = new Set();
@@ -203,7 +203,8 @@
       };
       itemById.set(id, item);
       item.children = (node.children || []).map((child, index) =>
-        indexNode(child, depth + 1, item, item.path, depth === 0 ? index : branchIndex)
+        indexNode(child, depth + 1, item, item.path,
+          depth === 0 ? index : depth === 1 ? (branchIndex * 5 + index) % palette.length : branchIndex)
       );
       return item;
     }
@@ -213,12 +214,12 @@
 
     function fontFor(item) {
       const size = item.depth === 0 ? 20 : item.depth === 1 ? 17 : item.depth === 2 ? 14 : 13;
-      const weight = item.depth < 3 ? 700 : 400;
+      const weight = item.depth === 0 ? 700 : item.depth < 3 ? 600 : 400;
       return { size, weight, lineHeight: Math.ceil(size * 1.35) };
     }
 
     function textWidth(text, font) {
-      measureContext.font = `${font.weight} ${font.size}px Georgia, "Noto Serif SC", "Songti SC", serif`;
+      measureContext.font = `${font.weight} ${font.size}px "Inter", "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif`;
       return Math.ceil(measureContext.measureText(text).width);
     }
 
@@ -321,6 +322,7 @@
         path.setAttribute('d', roundedElbow(link.from, link.to));
         path.setAttribute('class', `radial-edge depth-${link.to.depth}${route.has(link.from.id) && route.has(link.to.id) ? ' is-selected' : ''}`);
         path.style.setProperty('--branch-line', color.line);
+        path.style.setProperty('--branch-strong', color.strong);
         path.dataset.from = link.from.id;
         path.dataset.to = link.to.id;
         edgeFragment.append(path);
@@ -340,6 +342,7 @@
         group.setAttribute('transform', `translate(${item.x} ${item.y - item.height / 2})`);
         group.style.setProperty('--branch-strong', color.strong);
         group.style.setProperty('--branch-soft', color.soft);
+        group.style.setProperty('--branch-line', color.line);
 
         const tooltip = document.createElementNS(svgNS, 'title');
         tooltip.textContent = item.node.title;
@@ -347,7 +350,7 @@
         backdrop.setAttribute('class', 'radial-node-backdrop');
         backdrop.setAttribute('width', String(item.width));
         backdrop.setAttribute('height', String(item.height));
-        backdrop.setAttribute('rx', item.depth === 0 ? '8' : item.depth === 1 ? '6' : '3');
+        backdrop.setAttribute('rx', item.depth === 0 ? '10' : item.depth === 1 ? '8' : '6');
 
         const label = document.createElementNS(svgNS, 'text');
         label.setAttribute('class', 'radial-node-label');

@@ -1,5 +1,5 @@
 title: 若鸟的博客
-description: 若鸟的个人博客：日常、文章与持续生长的知识图谱。
+description: 若鸟的个人博客：记录系统、模型与工程实践。
 
 url: https://ruoniao.github.io
 permalink: blog/:title/
@@ -9,14 +9,12 @@ highlighter: rouge
 plugins: []
 
 navigation:
-  - title: Daily
-    url: /Daily/
   - title: Article
     url: /Article/
-  - title: Knowledge Graph
-    url: /knowledge-map/
-  - title: Me
-    url: /about-me/
+  # Knowledge Graph 暂时隐藏，页面仍保留在 /knowledge-map/。
+  # 恢复时取消下面两行注释即可。
+  # - title: Knowledge Graph
+  #   url: /knowledge-map/
 
 social:
   github: ruoniao

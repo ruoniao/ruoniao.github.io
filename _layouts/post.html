@@ -2,15 +2,14 @@
 layout: default
 ---
 <article class="reading">
-  {% if page.section == 'notes' %}<a class="back-link" href="{{ '/Daily/' | relative_url }}">← Daily</a>{% else %}<a class="back-link" href="{{ '/Article/' | relative_url }}">← Article</a>{% endif %}
+  <a class="back-link" href="{{ '/Article/' | relative_url }}"><span aria-hidden="true">←</span> Article</a>
   <header class="article-header">
-    <p class="section-label">{% if page.section == 'notes' %}Daily{% else %}Article{% endif %}</p>
     <h1>{{ page.title }}</h1>
-    <p class="post-meta"><time>{{ page.date | date: '%d %b, %Y' }}</time>{% if page.lastupdate %} · 更新于 {{ page.lastupdate | date: '%d %b, %Y' }}{% endif %}</p>
+    <p class="post-meta"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y-%m-%d' }}</time>{% if page.lastupdate %} <span aria-hidden="true">·</span> 更新于 {{ page.lastupdate | date: '%Y-%m-%d' }}{% endif %}</p>
   </header>
   <div class="article-content">{{ content }}</div>
   <nav class="post-navigation" aria-label="相邻文章">
-    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title }}</a>{% endif %}
-    {% if page.next %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} →</a>{% endif %}
+    {% if page.previous %}<a class="post-nav-link prev" href="{{ page.previous.url | relative_url }}"><span class="post-nav-label">← 上一篇</span><span class="post-nav-title">{{ page.previous.title }}</span></a>{% endif %}
+    {% if page.next %}<a class="post-nav-link next" href="{{ page.next.url | relative_url }}"><span class="post-nav-label">下一篇 →</span><span class="post-nav-title">{{ page.next.title }}</span></a>{% endif %}
   </nav>
 </article>

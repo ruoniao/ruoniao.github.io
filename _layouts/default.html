@@ -5,11 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{{ page.description | default: site.description | escape }}">
   <title>{{ page.title | escape }} · {{ site.data.profile.name }}</title>
-  <link rel="stylesheet" href="{{ '/assets/css/editorial.css' | relative_url }}">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="{{ '/assets/img/favicon.ico' | relative_url }}" type="image/x-icon">
+  <link rel="stylesheet" href="{{ '/assets/css/minimal.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/rouge-syntax-github.css' | relative_url }}">
   <link rel="alternate" type="application/rss+xml" title="若鸟的记录" href="{{ '/feed.xml' | relative_url }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   {% if page.map %}
+  <!-- 隐藏期间不收录知识图谱；恢复导航后可按需移除。 -->
+  <meta name="robots" content="noindex">
   <script>
     try { document.documentElement.dataset.mapView = localStorage.getItem('knowledge-map-view-v1') || 'radial'; }
     catch (_) { document.documentElement.dataset.mapView = 'radial'; }
@@ -19,13 +23,13 @@
 </head>
 {% assign active_nav = page.nav %}
 {% if page.layout == 'post' %}
-  {% if page.section == 'notes' %}{% assign active_nav = 'Daily' %}{% else %}{% assign active_nav = 'Article' %}{% endif %}
+  {% assign active_nav = 'Article' %}
 {% endif %}
 <body class="{% if page.map %}map-page{% endif %}">
   <a class="skip-link" href="#main">跳到内容</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="{{ '/knowledge-map/' | relative_url }}" aria-label="若鸟的博客">若鸟</a>
+      <a class="brand" href="{{ '/Article/' | relative_url }}" aria-label="若鸟的博客">若鸟</a>
       <nav aria-label="主导航">
         {% for item in site.navigation %}<a href="{{ item.url | relative_url }}" {% if active_nav == item.title %}aria-current="page"{% endif %}>{{ item.title }}</a>{% endfor %}
       </nav>
